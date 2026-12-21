@@ -49,4 +49,6 @@ public class Question2 {
             backtrack(open, close + 1, n, current + ")", result);
         }
     }
+    // Time Complexity: O(2^2N)
+    // Space Complexity: O(N * 2^2N)
 }
